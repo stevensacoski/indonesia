@@ -819,11 +819,11 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
   <div class="verdict">
     <h2>🧭 ¿Nos la vamos a pasar corriendo?</h2>
-    <p><b>Respuesta corta: no, pero con dos asteriscos.</b> El primero son los volcanes: <b>Bromo (6)</b> y el <b>Ijen (7)</b> van seguidos, con dos madrugones pegados. Por eso el día 8 es de recuperación. El segundo son los traslados del final: los días 12 y 16 tienen dos vuelos cada uno.</p>
-    <p>El respiro está en los barcos y en Bali: Komodo (10), el klotok en Borneo (14–15) y los dos últimos días en Sanur (17–18). De 19 días, la exigencia se concentra en <b>4</b>: Borobudur (2), Bromo (6), Ijen (7) y Padar (11).</p>
+    <p><b>Respuesta corta: no, pero con dos asteriscos.</b> El primero son los volcanes: <b>Bromo (6)</b> y el <b>Ijen (7)</b> van seguidos, con dos madrugones pegados. Por eso el día 8 tiene solo un paseo corto, opcional, y un vuelo. El segundo son los traslados: el día 12 es largo y termina en avión, y el 16 tiene dos vuelos.</p>
+    <p>El respiro está en los barcos y en Bali: Komodo (9), el klotok en Borneo (14–15) y los dos últimos días en Sanur (17–18). De 19 días, la exigencia se concentra en <b>4</b>: Borobudur (2), Bromo (6), Ijen (7) y Padar (10).</p>
     <p>
-      <span class="pill" style="background:rgba(210,69,47,.12);color:#b23420">Exigentes: 2 · 6 · 7 · 11</span>
-      <span class="pill" style="background:rgba(47,158,104,.12);color:#1f7a4e">De respirar: 1 · 8 · 10 · 14 · 15 · 17 · 18</span>
+      <span class="pill" style="background:rgba(210,69,47,.12);color:#b23420">Exigentes: 2 · 6 · 7 · 10</span>
+      <span class="pill" style="background:rgba(47,158,104,.12);color:#1f7a4e">De respirar: 1 · 9 · 14 · 15 · 17 · 18</span>
     </p>
   </div>
 
@@ -847,7 +847,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
     <p class="panel-lead">Cada día: el plan, el presupuesto de tiempo aproximado y <b>mi lectura</b> del ritmo — dónde no corremos nada y dónde conviene estar prevenido.</p>
     <div id="days"></div>
     <div class="note">
-      <b>⭐ Por qué cambió el orden (30 dic 2026).</b> El Parque Nacional Tanjung Puting cierra del <b>1 al 15 de junio de 2027</b>, y el klotok caía adentro. Ahora los volcanes y Komodo van antes, y Borneo queda del 17 al 19. Los vuelos de Etihad no cambian. Se perdió el día libre entre Bromo y el Ijen, y se sumó una noche de paso en Surabaya.
+      <b>⭐ Por qué cambió el orden (30 dic 2026).</b> El Parque Nacional Tanjung Puting cierra del <b>1 al 15 de junio de 2027</b>, y el klotok caía adentro. Ahora los volcanes y Komodo van antes, y Borneo queda del 17 al 19. Los vuelos de Etihad no cambian. Se perdió el día libre entre Bromo y el Ijen, y se sumó una noche de paso en Surabaya. El mismo día, Komodo pasó del 13–15 al <b>12–14</b>: hay mejores barcos compartidos los sábados, y queda más margen antes del klotok. Beratan y Jatiluwih pasaron al martes 15.
     </div>
   </div>
 
@@ -925,32 +925,35 @@ const days = [
   hl:["Subida ~3–3,5 km, 500–600 m de desnivel","Fuego azul: descenso de ~800 m, solo si lo habilitan","Amanecer sobre el lago ácido","Máscara de gases de verdad (la provee el operador)"],
   tiempos:[{t:"~01:00",d:"Salida del alojamiento"},{t:"02:00",d:"Puerta de Paltuding"},{t:"02:00–04:00",d:"Subida al borde"},{t:"~05:00",d:"Amanecer sobre el lago"},{t:"día",d:"Ferry + ruta a Ubud (7–9 h)"}],
   read:"rx|<b>El día más duro del viaje, y llega con el madrugón de Bromo encima.</b> Levantarse a la 1, subir el volcán y después 7–9 h hasta Ubud. Si están fundidos, se saltea la bajada al cráter. <b>Regla firme: no programar nada en Bali esa tarde.</b> Comida, ducha y dormir."},
- {n:8,date:"vie 11 jun",title:"Bali — Jatiluwih y Ulun Danu Beratan",lat:-8.3686,lng:115.1336,int:"relajado",noche:"Ubud",flags:["Día de recuperación"],
-  plan:"Terrazas de arroz del sistema subak (Patrimonio), sin la multitud de Tegalalang. Ulun Danu Beratan: el templo de agua con los techos de paja saliendo del lago Bratan.",
-  hl:["Jatiluwih: terrazas enormes y tranquilas","Ulun Danu Beratan: el templo del billete de 50.000 rupias","A ~1 h, mismo corredor de altura"],
-  tiempos:[{t:"mañana",d:"Jatiluwih, a gusto"},{t:"mediodía",d:"Traslado ~1 h"},{t:"tarde",d:"Ulun Danu Beratan"}],
-  read:"<b>Respiro total, y cae justo donde tiene que caer:</b> después de los dos madrugones. Paisaje lindo, poco esfuerzo. Si vienen reventados, se estira o acorta sin romper nada."},
- {n:9,date:"sáb 12 jun",title:"Ubud → vuelo a Labuan Bajo (Flores)",lat:-8.4156,lng:115.3153,int:"moderado",noche:"Labuan Bajo",flags:["Media mañana + vuelo","Horarios de 2026"],
-  plan:"Ubud a la mañana: Tirta Empul y sus piletas de purificación, o la cascada Tibumana. Después, vuelo DPS → Labuan Bajo.",
-  hl:["Tirta Empul: piletas de purificación","Alternativa: cascada Tibumana","Vuelo DPS → Labuan Bajo (~1 h 15)"],
-  tiempos:[{t:"mañana",d:"Tirta Empul / Tibumana (2–3 h)"},{t:"mediodía",d:"Traslado a DPS"},{t:"~17:00",d:"Vuelo a Labuan Bajo (16:45 o 17:15)"}],
-  read:"<b>Medio día de paseo tranquilo + vuelo corto.</b> No corremos. Llegada a Labuan Bajo a la noche, para arrancar el barco de Komodo descansados."},
- {n:10,date:"dom 13 jun",title:"🐉 Komodo D1 — embarque en el phinisi",lat:-8.58,lng:119.68,int:"relajado",noche:"A bordo (phinisi)",flags:["Ritmo de barco"],
-  plan:"Embarque en la goleta tradicional de madera. Navegación, islas y snorkel; al atardecer, isla Kalong, cuando miles de zorros voladores salen sobre los manglares.",
-  hl:["Navegación entre islas + snorkel","Atardecer en isla Kalong: nube de zorros voladores"],
-  tiempos:[{t:"mañana",d:"Embarque"},{t:"día",d:"Navegación + snorkel"},{t:"atardecer",d:"Isla Kalong"}],
-  read:"<b>Otro día para aflojar.</b> La vida pasa a bordo, sin apuro. Snorkel liviano y un atardecer de postal."},
- {n:11,date:"lun 14 jun",title:"🐉 Komodo D2 — Padar, dragones, mantas",lat:-8.6524,lng:119.5847,int:"exigente",noche:"A bordo (phinisi)",flags:["Madrugón para Padar","Día lleno (pero cómodo)"],
-  plan:"Padar al amanecer: subida al mirador sobre tres bahías de distinto color. Pink Beach de arena rosada. Dragones de Komodo a pie con ranger. Manta Point.",
-  hl:["Padar: amanecer sobre las tres bahías (subida ~30–45 min)","Pink Beach: arena rosada","Dragones de Komodo a pie con ranger","Manta Point: snorkel con mantas"],
-  tiempos:[{t:"~04:30",d:"Subida a Padar para el amanecer"},{t:"mañana",d:"Pink Beach + dragones (1–2 h)"},{t:"tarde",d:"Manta Point"}],
-  read:"rx|<b>Día lleno y con madrugón, pero cómodo:</b> todo arranca desde el barco y los tramos son cortos. El esfuerzo real es la subida a Padar antes del amanecer; lo demás es snorkel y caminatas breves. Exigente por el inicio temprano y la cantidad de hitos, no porque se sufra."},
- {n:12,date:"mar 15 jun",title:"🐉 Komodo D3 → vuelos a Bali y Surabaya",lat:-8.4964,lng:119.8877,via:[DPS,SUB],int:"moderado",noche:"Surabaya (de paso)",flags:["Barco + 2 vuelos","Horarios de 2026"],
-  plan:"Último snorkel y regreso a Labuan Bajo antes del mediodía. Vuelo a Denpasar, y de ahí otro a Surabaya. Se duerme cerca del aeropuerto.",
-  hl:["Último snorkel por la mañana","En Labuan Bajo <b>antes de las 12:00</b>","Hotel pegado al aeropuerto de Surabaya: mañana se vuela temprano"],
-  extra:[{h:"🔁 Si el barco se atrasa",cls:"planb",li:["Hay vuelos de Labuan Bajo a Denpasar hasta ~16:10, y de Denpasar a Surabaya hasta ~20:30","Si tampoco se llega: dormir en Bali, volar a Surabaya el miércoles a primera hora y tomar el de las 12:15 a Pangkalan Bun"]},{h:"⚠️ Dos vuelos, quizá en pasajes separados",cls:"warn",li:["Dejar al menos 3 h entre uno y otro en Denpasar"]}],
-  tiempos:[{t:"mañana",d:"Snorkel + navegación de vuelta"},{t:"antes 12:00",d:"Puerto de Labuan Bajo"},{t:"~13:40",d:"Vuelo a Denpasar (13:10 o 13:40)"},{t:"~18:00",d:"Vuelo a Surabaya (hay varios hasta la noche)"},{t:"noche",d:"Hotel en Surabaya"}],
-  read:"<b>Día de transporte, sin estrés si el barco cumple.</b> Única condición a pedir por escrito: que el phinisi <b>vuelva antes de las 12:00</b>. El klotok recién sale el jueves, así que un atraso no lo pone en riesgo."},
+ {n:8,date:"vie 11 jun",title:"Tirta Empul → vuelo a Labuan Bajo (Flores)",lat:-8.4156,lng:115.3153,int:"moderado",noche:"Labuan Bajo",flags:["Mañana corta + vuelo","Horarios a confirmar"],
+  plan:"A la mañana, Tirta Empul y sus piletas de purificación, solo si amanecen con ganas: viene del Ijen. Después, vuelo de Denpasar a Labuan Bajo.",
+  hl:["Tirta Empul: piletas de purificación, opcional","Vuelo DPS → Labuan Bajo (~1 h 15). <b>Conviene el de las 14:20</b>"],
+  extra:[{h:"🔁 Si el vuelo se demora o se cancela",cls:"planb",li:["Ese mismo día quedan otros a las 16:15, 16:45 y 17:15","El sábado hay uno a las 07:05 que llega 08:15, antes de que salga el barco"]}],
+  tiempos:[{t:"~08:30",d:"Tirta Empul (1–1,5 h)"},{t:"~10:30",d:"Traslado al aeropuerto"},{t:"14:20",d:"Vuelo, llega 15:30"},{t:"tarde",d:"Labuan Bajo, a descansar"}],
+  read:"<b>Es el día para cuidar.</b> El barco sale el sábado a las 09:30, así que lo que importa es dormir en Labuan Bajo. Si están fundidos del Ijen, se saltea el templo y no el descanso."},
+ {n:9,date:"sáb 12 jun",title:"🐉 Komodo D1 — embarque en el phinisi",lat:-8.58,lng:119.68,int:"relajado",noche:"A bordo (phinisi)",flags:["Barco compartido","Ritmo de barco"],
+  plan:"Embarque en la goleta tradicional de madera. Isla Kelor, snorkel en Manjarite y, al atardecer, isla Kalong, cuando miles de zorros voladores salen sobre los manglares.",
+  hl:["Kelor y snorkel en Manjarite","Atardecer en isla Kalong: nube de zorros voladores"],
+  extra:[{h:"⛵ Barco elegido (sin reservar)",li:["<b>Cari Organizer</b>, compartido, 3 días y 2 noches. 5,0 en Viator, con solo 4 reseñas (dic 2026)","<b>Los dos:</b> ~USD 730 en cabina para 4, o ~USD 1.100 con cabina propia. La entrada al parque va aparte: IDR 650.000 por persona, ~USD 71 los dos","<b>Incluye</b> comidas, equipo de snorkel, guía, fotógrafo y traslados en Labuan Bajo","Se cancela gratis hasta las 09:30 del viernes 11","<a href='https://www.viator.com/tours/Labuan-Bajo/3-Days-2-Nights-Sailling-Trip-to-Komodo-with-Phinisi-Boat/d50484-386421P1' target='_blank' rel='noopener'>Ver en Viator</a>"]}],
+  tiempos:[{t:"09:30",d:"Salida"},{t:"día",d:"Kelor + snorkel en Manjarite"},{t:"atardecer",d:"Isla Kalong"}],
+  read:"<b>Día para aflojar.</b> La vida pasa a bordo, sin apuro. Snorkel liviano y un atardecer de postal."},
+ {n:10,date:"dom 13 jun",title:"🐉 Komodo D2 — Padar, dragones, mantas",lat:-8.6524,lng:119.5847,int:"exigente",noche:"A bordo (phinisi)",flags:["Madrugón para Padar","Día lleno (pero cómodo)"],
+  plan:"Padar temprano: subida al mirador sobre tres bahías de distinto color. Dragones de Komodo a pie con ranger, Pink Beach de arena rosada, Manta Point y el banco de arena de Taka Makassar.",
+  hl:["Padar: las tres bahías (subida ~30–45 min)","Dragones de Komodo a pie con ranger","Pink Beach: arena rosada","Manta Point: snorkel con mantas, ~1 h. No está garantizado verlas","Taka Makassar: banco de arena"],
+  tiempos:[{t:"~04:30",d:"Subida a Padar (hora a confirmar)"},{t:"mañana",d:"Dragones + Pink Beach"},{t:"tarde",d:"Manta Point + Taka Makassar"}],
+  read:"rx|<b>Día lleno y con madrugón, pero cómodo:</b> todo arranca desde el barco y los tramos son cortos. El esfuerzo real es la subida a Padar; lo demás es snorkel y caminatas breves."},
+ {n:11,date:"lun 14 jun",title:"🐉 Komodo D3 → vuelo a Bali",lat:-8.4964,lng:119.8877,int:"moderado",noche:"Ubud",flags:["Barco + 1 vuelo","Horarios a confirmar"],
+  plan:"Último snorkel en Sebayur y regreso a Labuan Bajo. A la tarde, vuelo a Denpasar y traslado a Ubud.",
+  hl:["Último snorkel, en Sebayur","Vuelo recomendado: el de las 15:55","Preguntarle al operador a qué hora vuelve el barco: no lo publica"],
+  extra:[{h:"🔁 Si el barco se atrasa",cls:"planb",li:["Queda el vuelo de las 17:55, y otro cerca de las 19:00","En el peor caso se vuela el martes: se pierde el paseo de ese día, no el klotok"]}],
+  tiempos:[{t:"mañana",d:"Snorkel + navegación de vuelta"},{t:"15:55",d:"Vuelo a Denpasar, llega 17:05"},{t:"~19:00",d:"Ubud, cena y a dormir"}],
+  read:"<b>Día de transporte con margen.</b> Hay más de un vuelo a la tarde y nada importante al día siguiente a primera hora."},
+ {n:12,date:"mar 15 jun",title:"Ulun Danu Beratan y Jatiluwih → vuelo a Surabaya",lat:-8.2752,lng:115.1668,via:[DPS,SUB],int:"moderado",noche:"Surabaya (de paso)",flags:["Día largo","Vuelo a la noche"],
+  plan:"Primero Ulun Danu Beratan, el templo de agua con los techos de paja saliendo del lago Bratan. Después Jatiluwih, las terrazas de arroz del sistema subak (Patrimonio). De ahí al aeropuerto y vuelo a Surabaya.",
+  hl:["Beratan va primero: si el día se complica, se saltea Jatiluwih","Entradas: Beratan IDR 100.000 y Jatiluwih IDR 75.000 por persona","Hotel pegado al aeropuerto de Surabaya: mañana se vuela temprano"],
+  extra:[{h:"🚗 Cómo ir",li:["Auto chico con chofer, 10 h, con los bolsos en el baúl y final en el aeropuerto: ~USD 42 por el auto","<b>Todo el día, los dos:</b> ~USD 70 a 85 con entradas y almuerzo","Acordar antes el precio y que termine en el aeropuerto"]},{h:"🔁 Si se pierde el vuelo",cls:"planb",li:["Hay varios a Surabaya hasta las 20:30","Si no: dormir en Bali, volar el miércoles a primera hora y tomar el de las 12:15 a Pangkalan Bun"]}],
+  tiempos:[{t:"07:30",d:"Salida de Ubud"},{t:"09:00",d:"Ulun Danu Beratan"},{t:"11:15",d:"Jatiluwih y almuerzo"},{t:"13:30",d:"Hacia el aeropuerto, llegada ~16:30"},{t:"19:30",d:"Vuelo a Surabaya"}],
+  read:"<b>Largo pero lindo, y sin nada en juego.</b> Es el colchón entre Komodo y Borneo: si algo se atrasa, se recorta este día y el klotok del jueves no corre riesgo."},
  {n:13,date:"mié 16 jun",title:"Vuelo a Borneo (Pangkalan Bun)",lat:-2.6833,lng:111.6167,int:"moderado",noche:"Pangkalan Bun",flags:["Vuelo temprano","Tarde libre","Horarios de 2026"],
   plan:"Vuelo directo de Surabaya a Pangkalan Bun a la mañana. Después, casi un día entero sin apuro antes del klotok.",
   hl:["El de las 07:50 es el que conviene; el de las 12:15 queda de respaldo","Siesta y ropa a lavar: lo que queda es barco y Bali"],
@@ -990,8 +993,8 @@ const budget = [
  {name:"✅ Aéreo BCN → Yogyakarta / Denpasar → BCN (pagado)",min:2261,max:2261},
  {name:"Vuelos internos (6 vuelos) · monto del orden anterior, a recotizar en febrero",min:550,max:780},
  {name:"Klotok privado Tanjung Puting 3D/2N (cotizado: ~$920, o ~$785 con descuento; compartido: $650)",min:700,max:1200},
- {name:"Crucero phinisi Komodo 3D/2N, cabina privada",min:700,max:1400},
- {name:"Tasas del Parque Nacional de Komodo",min:150,max:300},
+ {name:"Barco compartido Komodo 3D/2N (elegido, sin reservar: ~$730 en cabina para 4, ~$1.100 con cabina propia)",min:700,max:1400},
+ {name:"Tasas del Parque Nacional de Komodo (cotizado: ~$71 los dos)",min:150,max:300},
  {name:"Alojamiento, 13 noches en tierra (4 a bordo)",min:780,max:1430},
  {name:"Choferes y traslados (tren, Bromo, Ijen, ferry, Bali)",min:530,max:780},
  {name:"Entradas y actividades (con amanecer en Borobudur)",min:470,max:720},
@@ -1004,16 +1007,16 @@ const alerts = [
    {sev:"crit",title:"Klotok del 17 al 19: vuelta a tiempo para el vuelo",what:"Sin atracar ~08:30 el sábado 19 no se llega al vuelo de ~10:30, el último directo a Surabaya.",act:"El operador ya dijo que los deja en el aeropuerto a horario de check-in. Pasarle la hora exacta del vuelo y que lo confirme por escrito."},
    {sev:"crit",title:"Klotok: lo que falta preguntar al reservar",what:"La seña es de 30% como mínimo y todavía no sabemos cómo se paga ni qué pasa si se cancela.",act:"Pedir PayPal, política de cancelación y confirmar Camp Leakey y Pondok Tanggui. Cotización y contacto, en el día 14."},
    {sev:"warn",title:"Klotok: Tanjung Harapan en duda",what:"Sigue cerrado por los incendios de fines de 2026. Es la parada del primer día.",act:"Preguntar más cerca de la fecha si abrió, o qué campamento lo reemplaza."},
-   {sev:"crit",title:"Phinisi de Komodo (13 al 15): regreso antes de 12:00 del 15",what:"Ese mismo día hay dos vuelos, a Denpasar y a Surabaya.",act:"Por escrito. Si no lo garantizan, dormir el 15 en Bali y volar el 16 temprano, para tomar el de las 12:15 a Pangkalan Bun."},
-   {sev:"crit",title:"Phinisi: slots de parque en SiOra",what:"Padar al amanecer tiene el cupo más chico del parque. Sin slot, no se sube.",act:"Condición escrita: slots cargados en SiOra para Padar del 14 y el trekking de dragones. Un barco sin slot de Padar no sirve."},
+   {sev:"crit",title:"Barco de Komodo del 12 al 14: reservar",what:"Los compartidos que salen en sábado son pocos.",act:"Cari Organizer por Viator, 2 personas, Share Cabin. Cancelación gratis hasta el viernes 11 a las 09:30. Preguntar la hora de vuelta del lunes 14, y comprar los vuelos recién con el barco confirmado."},
+   {sev:"crit",title:"Phinisi: slots de parque en SiOra",what:"Padar al amanecer tiene el cupo más chico del parque. Sin slot, no se sube.",act:"Condición escrita: slots cargados en SiOra para Padar del 13 y el trekking de dragones. Un barco sin slot de Padar no sirve."},
    {sev:"crit",title:"Jomblang del 7",what:"Cupo ~80/día y una sola salida (09:30). Varias fuentes dicen que no hay reserva real.",act:"Operador licenciado que confirme el lugar por escrito. Estar en el basecamp 08:00–08:30."},
    {sev:"warn",title:"✅ Aéreo internacional: comprado",what:"No presentarse a un tramo cancela los siguientes, y la tarifa que revisamos no admite cambios.",act:"Revisar el estado de Abu Dabi antes de viajar y que el seguro cubra ese caso."},
  ]},
  {when:"Feb–Mar 2027", cls:"", lead:"Antes de que empuje la vacación escolar indonesia.", items:[
-   {sev:"crit",title:"Alojamiento en Labuan Bajo, Sanur y Ubud",what:"Labuan Bajo (12) y Sanur (19 y 20) caen en la rampa de la vacación escolar doméstica, desde el 12 jun. Ubud (10 y 11), justo antes.",act:"Reservar con anticipación."},
+   {sev:"crit",title:"Alojamiento en Labuan Bajo, Sanur y Ubud",what:"Labuan Bajo (11), Ubud (10 y 14) y Sanur (19 y 20) caen cerca o adentro de la vacación escolar doméstica, que arranca el 12 jun.",act:"Reservar con anticipación."},
    {sev:"crit",title:"Entradas del amanecer en Borobudur, sábado 5",what:"Solo 100 lugares por día, y es fin de semana de feriado.",act:"Comprar apenas habiliten la fecha en ticket.injourneydestination.id (IDR 1.000.000 por persona). Si no hay lugar: cerro Punthuk Setumbu + subida de las 08:30 (IDR 455.000)."},
    {sev:"crit",title:"Una noche en Borobudur, viernes 4",what:"Durmiendo en Yogyakarta habría que salir a eso de las 03:00.",act:"Hospedaje cerca de la entrada del templo."},
-   {sev:"warn",title:"Vuelos internos",what:"Grilla de junio 2027 todavía no firme; Nam Air y Batik reprograman.",act:"Revisar horarios a principios de febrero y comprar entre febrero y marzo. Son 6: DPS–LBJ del 12 · LBJ–DPS y DPS–Surabaya del 15 · Surabaya–PKN del 16 · PKN–Surabaya y Surabaya–DPS del 19. El 15 y el 19 conviene un solo pasaje, o dejar margen entre los dos vuelos."},
+   {sev:"warn",title:"Vuelos internos",what:"Grilla de junio 2027 todavía no firme; Nam Air y Batik reprograman.",act:"Revisar horarios a principios de febrero y comprar entre febrero y marzo. Son 6: DPS–LBJ del 11 · LBJ–DPS del 14 · DPS–Surabaya del 15 · Surabaya–PKN del 16 · PKN–Surabaya y Surabaya–DPS del 19. El 19 conviene un solo pasaje, o dejar margen entre los dos vuelos."},
    {sev:"warn",title:"Alojamiento del resto",what:"",act:"Yogyakarta (noches del 5, 6 y 7), Cemoro Lawang (8), Licin (9), Surabaya cerca del aeropuerto (15) y Pangkalan Bun (16)."},
  ]},
  {when:"Mayo 2027", cls:"", lead:"Confirmaciones que recién se saben cerca de la fecha.", items:[
@@ -1037,7 +1040,7 @@ const alerts = [
 const map = L.map('map',{scrollWheelZoom:true, zoomControl:true, attributionControl:false}).setView([-6,115],5);
 L.geoJSON(LAND,{style:{fillColor:'#eee6d2',color:'#cdbf9b',weight:1,fillOpacity:1}}).addTo(map);
 
-const flightLegs = new Set(['9-10','12-13','16-17']);
+const flightLegs = new Set(['8-9','11-12','12-13','16-17']);
 const mapped = days.filter(d=>d.lat!==null);
 const bounds=[];
 mapped.forEach(d=>bounds.push([d.lat,d.lng]));
